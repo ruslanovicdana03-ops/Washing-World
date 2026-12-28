@@ -1,2 +1,15 @@
-# Washing-World
-Washing World is an interactive washing machine simulator. Explore washing machines, control the drum, choose washing programs, adjust temperature and experience realistic washing cycles.
+# Washing World
+
+Интерактивный симулятор стиральной машины, адаптированный для телефонов.
+
+## Возможности
+- Выбор одной из шести программ стирки.
+- Настройка температуры и скорости отжима.
+- Запуск, пауза, продолжение и сброс цикла.
+- Анимация барабана и индикация этапов стирки.
+- Каталог типов стиральных машин и короткие факты.
+
+## Публикация на GitHub Pages
+Открой Settings → Pages и выбери GitHub Actions в разделе Build and deployment. Workflow автоматически соберёт и опубликует сайт после push в ветку main.
+
+Это учебная игровая модель, она не управляет настоящей стиральной машиной.
