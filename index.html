@@ -7,6 +7,12 @@
 <style>
 :root{--bg:#0b1421;--panel:#142235;--panel2:#1b2d43;--line:#2b4058;--text:#edf5fc;--muted:#9bb0c5;--blue:#55b9ff;--cyan:#78e0df;--green:#83e0b0;--orange:#ffca79}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#1c4562 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,select{font:inherit}button{cursor:pointer}.wrap{width:min(1120px,calc(100% - 30px));margin:auto}.top{position:sticky;top:0;z-index:5;background:#0b1421eF;backdrop-filter:blur(16px);border-bottom:1px solid #26384d}.nav{height:66px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:850;letter-spacing:.3px;font-size:19px}.brand b{color:var(--blue)}.navlinks{display:flex;gap:20px}.navlinks a{color:var(--muted);text-decoration:none;font-size:14px}.navlinks a:hover{color:white}.hero{padding:42px 0 24px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:28px}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.03;margin:12px 0}.hero p{color:var(--muted);max-width:550px}.heroArt{min-height:210px;display:grid;place-items:center;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#1b344c,#101d2d);overflow:hidden}.heroArt .washer{transform:scale(.86)}.section{padding:28px 0}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:16px}.section h2{font-size:25px;margin:0}.sub{color:var(--muted);margin:5px 0 0}.simgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:linear-gradient(145deg,#17283d,#111e2e);border:1px solid var(--line);border-radius:20px;padding:18px;min-width:0}.machineStage{min-height:365px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#28425a 0,#15273b 48%,#101b2a 78%);border-radius:15px}.washer{width:250px;height:330px;border-radius:20px;background:linear-gradient(110deg,#f4f7f8,#b9c7d0 45%,#e9eef0 70%,#a6b5bf);box-shadow:inset -10px 0 20px #64798955,0 22px 35px #0007;position:relative;padding:15px;color:#263747}.washer:before{content:"";position:absolute;left:0;right:0;top:0;height:65px;background:linear-gradient(#f8fbfc,#d5dfe4);border-radius:20px 20px 4px 4px}.machineTop{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;height:38px}.machineBrand{font-size:11px;font-weight:900;letter-spacing:1.4px}.screen{background:#172b3a;color:#8df3df;border-radius:4px;padding:4px 7px;font:10px ui-monospace,monospace;box-shadow:inset 0 0 7px #0008}.dial{position:absolute;right:17px;top:17px;width:29px;height:29px;border-radius:50%;background:linear-gradient(135deg,#fefefe,#899aa6);border:2px solid #7b8d98;box-shadow:0 2px 3px #52616c}.drawer{position:absolute;left:18px;top:51px;width:70px;height:8px;border-radius:2px;background:#a7b6bf;box-shadow:inset 0 1px 2px #52616c}.door{position:absolute;left:50%;top:100px;transform:translateX(-50%);width:190px;height:190px;border-radius:50%;background:linear-gradient(135deg,#8c9da8,#d9e2e7 38%,#748896 60%,#e6edf0);padding:13px;box-shadow:inset 0 5px 12px #fff8,0 5px 9px #586a76}.doorGlass{height:100%;width:100%;border-radius:50%;border:7px solid #344c5d;background:radial-gradient(circle at 38% 30%,#6b91a6,#1a3449 55%,#091724);overflow:hidden;position:relative;box-shadow:inset 0 0 22px #000b}.drum{position:absolute;inset:12px;border-radius:50%;border:3px dashed #a5bdc8aa;background:repeating-radial-gradient(circle,#526e7d 0 2px,#274454 3px 7px);transform:rotate(0deg);transition:filter .3s}.drum:after{content:"";position:absolute;inset:25%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#819eaa,#263f50 70%);border:2px solid #a9c1ca66}.water{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(#6edbd877,#168bc9aa);transition:height 1s;z-index:2;opacity:.8}.machineBase{position:absolute;bottom:15px;left:18px;right:18px;height:9px;border-radius:4px;background:#a5b4bd}.machineBase:before,.machineBase:after{content:"";position:absolute;bottom:-8px;width:16px;height:9px;background:#73838c;border-radius:0 0 4px 4px}.machineBase:before{left:7px}.machineBase:after{right:7px}.machineLabel{position:absolute;bottom:35px;left:0;right:0;text-align:center;color:#647987;font-size:8px;letter-spacing:1px}.statusrow{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px;margin-top:12px}.statusrow strong{color:var(--green)}.controls h3{font-size:16px;margin:0 0 12px}.programs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.program{border:1px solid var(--line);background:#132238;color:var(--text);padding:10px;border-radius:12px;text-align:left}.program small{display:block;color:var(--muted);font-size:11px}.program.active{border-color:var(--blue);background:#173652;box-shadow:inset 0 0 0 1px #55b9ff55}.settings{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.field label{display:block;color:var(--muted);font-size:12px;margin-bottom:5px}.field select{width:100%;padding:10px;border-radius:10px;background:#0e1b2b;border:1px solid var(--line);color:var(--text)}.actions{display:flex;gap:9px}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:800}.primary{background:linear-gradient(135deg,#64c5ff,#53a7ed);color:#071726;flex:1}.secondary{background:#243950;color:var(--text);border:1px solid #39536d}.btn:disabled{opacity:.45;cursor:not-allowed}.progressbox{margin-top:15px;padding:12px;border-radius:12px;background:#0d1a29;border:1px solid var(--line)}.progressmeta{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.track{height:8px;background:#26394c;border-radius:99px;overflow:hidden;margin-top:8px}.fill{height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:width .4s}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.fact,.model{background:#142438;border:1px solid var(--line);border-radius:16px;padding:16px}.fact b{display:block;font-size:24px;color:var(--cyan)}.fact span{color:var(--muted);font-size:13px}.models{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.modelIcon{height:105px;border-radius:12px;background:linear-gradient(145deg,#29465d,#13273b);display:grid;place-items:center;font-size:48px;margin-bottom:12px}.model h3{margin:0 0 4px}.model p{margin:0;color:var(--muted);font-size:13px}.footer{border-top:1px solid var(--line);margin-top:28px;padding:22px 0;color:var(--muted);font-size:12px}.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#e8f6ff;color:#10263a;padding:10px 16px;border-radius:12px;font-weight:700;transition:.25s;z-index:9}.toast.show{opacity:1;transform:translate(-50%,0)}@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:28px}.heroArt{min-height:180px}.simgrid{grid-template-columns:1fr}.machineStage{min-height:350px}.facts{grid-template-columns:1fr 1fr}.models{grid-template-columns:1fr}.navlinks{gap:10px}.navlinks a{font-size:12px}.brand{font-size:16px}}@media(max-width:390px){.navlinks a:nth-child(3){display:none}.washer{transform:scale(.9)}.panel{padding:13px}}
+
+/* Washing World game expansion */
+.gamebar{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.stat{flex:1;min-width:110px;background:#0d1a29;border:1px solid var(--line);border-radius:12px;padding:12px}.stat b{display:block;color:var(--cyan);font-size:22px}.stat span{color:var(--muted);font-size:12px}
+.gamegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.laundry{display:flex;align-items:center;gap:12px;background:#0d1a29;border:1px solid var(--line);border-radius:14px;padding:12px}.laundryIcon{font-size:38px}.laundry small{display:block;color:var(--muted)}.meter{height:8px;background:#26394c;border-radius:20px;overflow:hidden;margin-top:7px}.meter i{display:block;height:100%;background:linear-gradient(90deg,#ff9a72,#83e0b0);width:70%}
+.shopitem{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px;background:#0d1a29;border:1px solid var(--line);border-radius:12px;margin-top:8px}.shopitem p{margin:0;color:var(--muted);font-size:12px}.smallbtn{border:1px solid #45617a;background:#20374e;color:white;border-radius:9px;padding:8px 10px;font-weight:700;white-space:nowrap}.smallbtn:disabled{opacity:.4}.warn{color:var(--orange);font-size:12px;min-height:18px;margin:9px 0}
+@media(max-width:600px){.gamegrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -19,7 +25,34 @@
 <button class="program active" data-program="cotton">Хлопок <small>Обычная стирка • 90 сек</small></button><button class="program" data-program="quick">Быстрая <small>Лёгкая стирка • 45 сек</small></button><button class="program" data-program="delicate">Деликатная <small>Бережный режим • 70 сек</small></button><button class="program" data-program="rinse">Полоскание <small>Только полоскание • 35 сек</small></button><button class="program" data-program="spin">Отжим <small>Без подачи воды • 30 сек</small></button><button class="program" data-program="eco">Эко 40° <small>Экономичный режим • 110 сек</small></button>
 </div><div class="settings"><div class="field"><label for="temp">Температура</label><select id="temp"><option>Холодная</option><option selected>30°C</option><option>40°C</option><option>60°C</option><option>90°C</option></select></div><div class="field"><label for="spin">Скорость отжима</label><select id="spin"><option>Без отжима</option><option>400 об/мин</option><option selected>800 об/мин</option><option>1000 об/мин</option><option>1200 об/мин</option></select></div></div><div class="actions"><button class="btn primary" id="startBtn">▶ Старт</button><button class="btn secondary" id="resetBtn">Сброс</button></div><div class="progressbox"><div class="progressmeta"><span id="progressLabel">Ожидание запуска</span><b id="timeLeft">01:30</b></div><div class="track"><div class="fill" id="progressFill"></div></div></div></div></div></section>
 <section class="section" id="models"><div class="sectionhead"><div><div class="eyebrow">Коллекция</div><h2>Типы стиральных машин</h2><p class="sub">Несколько распространённых конструкций.</p></div></div><div class="models"><article class="model"><div class="modelIcon">▣</div><h3>Фронтальная</h3><p>Загрузка через круглую дверцу спереди. Самый распространённый тип.</p></article><article class="model"><div class="modelIcon">▤</div><h3>Вертикальная</h3><p>Бельё загружается сверху. Удобна там, где мало места перед машиной.</p></article><article class="model"><div class="modelIcon">◉</div><h3>Компактная</h3><p>Меньше стандартной по размеру. Подходит для небольших помещений.</p></article></div></section>
-<section class="section" id="facts"><div class="sectionhead"><div><div class="eyebrow">Немного знаний</div><h2>Факты о стирке</h2></div></div><div class="facts"><div class="fact"><b>2</b><span>основных типа загрузки: фронтальная и вертикальная.</span></div><div class="fact"><b>°C</b><span>температура влияет на выбор программы и ткани.</span></div><div class="fact"><b>об/мин</b><span>скорость отжима влияет на то, сколько воды останется в белье.</span></div></div></section>
+
+<section class="section" id="laundryGame">
+ <div class="sectionhead"><div><div class="eyebrow">Режим карьеры</div><h2>Прачечная: заказы и улучшения</h2><p class="sub">Стирай заказы, получай монеты и открывай более мощные машины.</p></div></div>
+ <div class="gamebar">
+  <div class="stat"><b id="coins">0</b><span>Монеты</span></div>
+  <div class="stat"><b id="level">1</b><span>Уровень прачечной</span></div>
+  <div class="stat"><b id="cleanCount">0</b><span>Выполнено заказов</span></div>
+ </div>
+ <div class="gamegrid">
+  <div class="panel">
+   <h3>Текущий заказ</h3>
+   <div class="laundry"><div class="laundryIcon" id="laundryIcon">🧺</div><div style="flex:1"><b id="orderName">Повседневная одежда</b><small id="orderDesc">Средняя загрязнённость • награда 35 монет</small><div class="meter"><i id="dirtMeter"></i></div></div></div>
+   <div class="settings">
+    <div class="field"><label for="detergent">Средство для стирки</label><select id="detergent"><option value="basic">Обычный порошок</option><option value="gel">Гель (+10 монет)</option><option value="eco">Эко-средство (+15 монет)</option></select></div>
+    <div class="field"><label for="softener">Кондиционер</label><select id="softener"><option value="no">Не добавлять</option><option value="yes">Добавить (+5 монет)</option></select></div>
+   </div>
+   <div class="warn" id="faultText">Неисправностей нет. Пока что.</div>
+   <div class="actions"><button class="btn primary" id="newOrder">Новый заказ</button><button class="btn secondary" id="repairBtn" disabled>Ремонт</button></div>
+  </div>
+  <div class="panel">
+   <h3>Магазин техники</h3>
+   <div class="shopitem"><div><b>WW Basic</b><p>Стартовая машина • уже куплена</p></div><span>✓</span></div>
+   <div class="shopitem"><div><b>WW Aqua Pro</b><p>Быстрее стирает • 150 монет</p></div><button class="smallbtn" id="buyPro">Купить</button></div>
+   <div class="shopitem"><div><b>WW Turbo 12</b><p>Премиум-отжим • 350 монет</p></div><button class="smallbtn" id="buyTurbo">Купить</button></div>
+   <p class="sub" id="machineInfo">Твоя машина: WW Basic</p>
+  </div>
+ </div>
+</section><section class="section" id="facts"><div class="sectionhead"><div><div class="eyebrow">Немного знаний</div><h2>Факты о стирке</h2></div></div><div class="facts"><div class="fact"><b>2</b><span>основных типа загрузки: фронтальная и вертикальная.</span></div><div class="fact"><b>°C</b><span>температура влияет на выбор программы и ткани.</span></div><div class="fact"><b>об/мин</b><span>скорость отжима влияет на то, сколько воды останется в белье.</span></div></div></section>
 </main><footer class="footer"><div class="wrap">Washing World · Учебный интерактивный симулятор. Это игровая модель, а не управление настоящей бытовой техникой.</div></footer><div class="toast" id="toast"></div>
 <script>
 const durations={cotton:90,quick:45,delicate:70,rinse:35,spin:30,eco:110};const labels={cotton:"Хлопок",quick:"Быстрая стирка",delicate:"Деликатная",rinse:"Полоскание",spin:"Отжим",eco:"Эко 40°"};let program="cotton",remaining=durations.cotton,elapsed=0,running=false,paused=false,timer=null;
@@ -37,4 +70,48 @@ $("resetBtn").addEventListener("click",()=>{running=false;paused=false;stopTimer
 $("temp").addEventListener("change",e=>notify("Температура: "+e.target.value));
 $("spin").addEventListener("change",e=>notify("Отжим: "+e.target.value));
 const style=document.createElement("style");style.textContent="@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}";document.head.appendChild(style);render();
+
+/* Career mode */
+let cash=0, ordersDone=0, machineLevel=0, currentOrder=0, fault=false;
+const orders=[
+ {name:"Повседневная одежда",desc:"Средняя загрязнённость",icon:"👕",dirt:65,reward:35},
+ {name:"Спортивная форма",desc:"Сильная загрязнённость",icon:"🥼",dirt:90,reward:50},
+ {name:"Постельное бельё",desc:"Лёгкая загрязнённость",icon:"🛏️",dirt:35,reward:25},
+ {name:"Полотенца",desc:"Средняя загрязнённость",icon:"🧺",dirt:55,reward:30},
+ {name:"Детская одежда",desc:"Очень сильная загрязнённость",icon:"🧸",dirt:100,reward:60}
+];
+function updateCareer(){
+ const o=orders[currentOrder];$("coins").textContent=cash;$("level").textContent=1+Math.floor(ordersDone/3);$("cleanCount").textContent=ordersDone;
+ $("orderName").textContent=o.name;$("orderDesc").textContent=o.desc+" • награда "+o.reward+" монет";$("laundryIcon").textContent=o.icon;$("dirtMeter").style.width=o.dirt+"%";
+ $("faultText").textContent=fault?"⚠ Обнаружен засор фильтра! Стирка не принесёт награду, пока не починишь машину.":"Неисправностей нет.";
+ $("repairBtn").disabled=!fault||cash<20;$("buyPro").disabled=machineLevel>=1||cash<150;$("buyPro").textContent=machineLevel>=1?"Куплена":"Купить";
+ $("buyTurbo").disabled=machineLevel>=2||cash<350;$("buyTurbo").textContent=machineLevel>=2?"Куплена":"Купить";
+ $("machineInfo").textContent="Твоя машина: "+(machineLevel===0?"WW Basic":machineLevel===1?"WW Aqua Pro":"WW Turbo 12");
+}
+$("newOrder").addEventListener("click",()=>{
+ if(running||paused){notify("Сначала закончи текущий цикл.");return}
+ currentOrder=(currentOrder+1)%orders.length;fault=Math.random()<.22;updateCareer();notify("Новый заказ принят!");
+});
+$("repairBtn").addEventListener("click",()=>{if(!fault||cash<20)return;cash-=20;fault=false;updateCareer();notify("Фильтр очищен. Машина снова готова.")});
+$("buyPro").addEventListener("click",()=>{if(machineLevel||cash<150)return;cash-=150;machineLevel=1;updateCareer();notify("WW Aqua Pro куплена!")});
+$("buyTurbo").addEventListener("click",()=>{if(machineLevel>=2||cash<350)return;cash-=350;machineLevel=2;updateCareer();notify("WW Turbo 12 куплена!")});
+const oldTick=tick;
+tick=function(){
+ if(!running)return;
+ elapsed++;remaining=Math.max(0,durations[program]-elapsed);render();
+ if(remaining===0){
+  running=false;paused=false;stopTimer();render();
+  if(!fault){
+   const o=orders[currentOrder];let reward=o.reward;
+   if($("detergent").value==="gel")reward+=10;
+   if($("detergent").value==="eco")reward+=15;
+   if($("softener").value==="yes")reward+=5;
+   if(machineLevel===1)reward+=8;if(machineLevel===2)reward+=18;
+   cash+=reward;ordersDone++;notify("Заказ выполнен! +"+reward+" монет.");
+  }else notify("Заказ завершён, но неисправность испортила результат. Нужен ремонт.");
+  updateCareer();
+ }
+};
+updateCareer();
+
 </script></body></html>
